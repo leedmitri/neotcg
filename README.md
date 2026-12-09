@@ -40,7 +40,7 @@ var deckDictionary = {
 ```
 
 ## UPDATEtradingcards.js
-Contains a single variable "tradingcards" that holds a string of comma seperated card names. The cards names should be of cards the player owns and wants to trade, beginning with recently received cards.
+Contains a single variable "tradingcards" that holds a string of comma separated card names. The cards names should be of cards the player owns and wants to trade, beginning with recently received cards.
 
 The format for the variable is:
 ```
@@ -52,7 +52,7 @@ var tradingcards = "obnoxious02, help06, sturdy09";
 ```
 
 ## UPDATEkeepingcards.js
-Contains a single variable "tradingcards" that holds a string of comma seperated card names. The cards names should be of cards the player owns and wants to trade.
+Contains a single variable "keepingcards" that holds a string of comma separated card names. The cards names should be of cards the player owns and wants to keep, beginning with recently received cards.
 
 The format for the variable is:
 ```
@@ -65,7 +65,7 @@ var keepingcards = "obnoxious02, help06, sturdy09";
 
 
 ## UPDATEfuturecards.js
-Contains a single variable "futurecards" that holds a string of comma seperated card names. The card names should be cards of decks the player plans on collecting in the future.
+Contains a single variable "futurecards" that holds a string of comma separated card names. The card names should be cards of decks the player plans on collecting in the future.
 
 The format for the variable is:
 ```
