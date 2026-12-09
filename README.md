@@ -1,6 +1,6 @@
 # NeoTCG
 A Neocities friendly setup for Colors TCG.  
-See more about Colors TCG and NeoTCG updates [here](https://gloomlee.neocities.org/neotcg/neotcg.html).  
+See more about Colors TCG and NeoTCG updates [here](https://earthslee.neocities.org/neotcg/neotcg.html).  
 Please make sure to not overwrite your files by pulling from the github, especially your UPDATE files.
 
 # Automation Features
@@ -22,13 +22,13 @@ Please make sure to not overwrite your files by pulling from the github, especia
 - Priority decks displayed in grid format with cards you own and placeholders
 - Pending trades
 
-An example setup can be seen [here](https://gloomlee.neocities.org/colorstcg/neotcgexample/).
+An example setup can be seen [here](https://earthslee.neocities.org/colorstcg/neotcgexample/).
 
 # How to Use
 The js files beginning with "UPDATE" are the files that a user needs to update and change as they play Colors TCG. These files control all of the pages, and must stay in their given format.
 
 ## UPDATEcolorstcgdeckdata.js
-Contains a single variable "deckDictionary" that holds a dictionary of data scrapped from Colors TCG's [deck page](https://colors-tcg.eu/cards.php?view=alpha). This dictionary needs to be updated for new deck releases. In order to update, go to (https://colors-tcg.eu/cards.php?view=alpha) and right click -> save as, and you will get an html. Then upload the file on [Gloomlee's website](https://gloomlee.neocities.org/colorstcg/colorstcgscrapper.html), which will output the deckDictionary variable for you to copy and paste into the UPDATEcolorstcgdeckdata.js file. Overwrite the contents of UPDATEcolorstcgdeckdata.js, don't append to it.
+Contains a single variable "deckDictionary" that holds a dictionary of data scrapped from Colors TCG's [deck page](https://colors-tcg.eu/cards.php?view=alpha). This dictionary needs to be updated for new deck releases. In order to update, go to (https://colors-tcg.eu/cards.php?view=alpha) and right click -> save as, and you will get an html. Then upload the file on [Gloomlee's website](https://earthslee.neocities.org/colorstcg/colorstcgscrapper.html), which will output the deckDictionary variable for you to copy and paste into the UPDATEcolorstcgdeckdata.js file. Overwrite the contents of UPDATEcolorstcgdeckdata.js, don't append to it.
 
 **This will need to be updated every month and/or for every new Colors TCG deck release, in order to get the series, character name, and color data for the new decks. This data is used for displaying the deck colors on the collecting page, sorting by color on your collection pages, and searching by series name/ character name on your collection pages.**
 
@@ -202,6 +202,6 @@ Signatures can be listed in UPDATEkeepingcards.js, and their image placed in you
 Mastery images go in your cards folder as if a normal card. When you master a deck, it will automatically put the mastery image on your home page.
 
 **My collecting page is not showing all of the decks I entered as high priority, what should I do?**  
-If the collecting page breaks, its likely due to not having your UPDATEcolorstcgdeckdata.js file updated. If you have a recently released deck entered as high priority, but do not have an updated UPDATEcolorstcgdeckdata.js file, it will not be able to find its color data, and will break. Try updating the file by downloading Color TCG's [deck html page](https://colors-tcg.eu/cards.php?view=alpha) by right clicking and saving, then upload the .htm file at [Gloomlee's website](https://gloomlee.neocities.org/colorstcg/colorstcgscrapper.html). Copy and paste the resulting deck dictionary variable in your UPDATEcolorstcgdeckdata.js, overwriting what is already there. If you still have issues, make sure the deck names do not have spelling errors.  
-**UPDATE 12/16/2022**: This has been fixed. make sure you have an updated functions.js file from the github, and check out the [neoTCG update page](https://gloomlee.neocities.org/neotcg/updates.html) to see the changes.
+If the collecting page breaks, its likely due to not having your UPDATEcolorstcgdeckdata.js file updated. If you have a recently released deck entered as high priority, but do not have an updated UPDATEcolorstcgdeckdata.js file, it will not be able to find its color data, and will break. Try updating the file by downloading Color TCG's [deck html page](https://colors-tcg.eu/cards.php?view=alpha) by right clicking and saving, then upload the .htm file at [Gloomlee's website](https://earthslee.neocities.org/colorstcg/colorstcgscrapper.html). Copy and paste the resulting deck dictionary variable in your UPDATEcolorstcgdeckdata.js, overwriting what is already there. If you still have issues, make sure the deck names do not have spelling errors.  
+**UPDATE 12/16/2022**: This has been fixed. make sure you have an updated functions.js file from the github, and check out the [neoTCG update page](https://earthslee.neocities.org/neotcg/updates.html) to see the changes.
 
